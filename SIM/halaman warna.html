@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Belajar Warna</title>
+    <link rel="stylesheet" href="/SIM/halaman warna .css" />
+  </head>
+  <body>
+    <div class="dekorasiatas">
+      <img src="gambarsim/bintang-bg.png" alt="" />
+    </div>
+
+    <!-- Tombol Kembali Bulat Pojok Kiri Atas -->
+    <a href="/hewan/halaman awal.html" class="back-button">
+      <img src="gambarsim/panah.png" alt="Kembali" />
+    </a>
+
+    <div class="awan">
+      <img src="gambarsim/awankiri.png" alt="" />
+    </div>
+
+    <!-- Label Desktop - 14 -->
+    <div class="desktop-label">
+      <p>Color</p>
+    </div>
+
+    <!-- Bintang Dekorasi -->
+    <div class="star" style="top: 8%; left: 12%; font-size: 16px">✦</div>
+    <div class="star" style="top: 12%; left: 18%; font-size: 12px">+</div>
+    <div class="star" style="top: 22%; right: 15%; font-size: 14px">✦</div>
+    <div class="star" style="top: 45%; left: 8%; font-size: 18px">+</div>
+    <div class="star" style="top: 68%; left: 10%; font-size: 14px">+</div>
+    <div class="star" style="bottom: 35%; right: 12%; font-size: 16px">+</div>
+
+    <div class="container">
+      <!-- Baris 1 -->
+      <div class="card" onclick="speakColor('merah')">
+        <div class="photo-frame">
+          <div class="color-box red"></div>
+          <div class="label">MERAH</div>
+        </div>
+      </div>
+
+      <div class="card" onclick="speakColor('orange')">
+        <div class="photo-frame">
+          <div class="color-box orange"></div>
+          <div class="label">ORANGE</div>
+        </div>
+      </div>
+
+      <!-- Baris 2 -->
+      <div class="card" onclick="speakColor('hijau')">
+        <div class="photo-frame">
+          <div class="color-box green"></div>
+          <div class="label">HIJAU</div>
+        </div>
+      </div>
+
+      <div class="card" onclick="speakColor('kuning')">
+        <div class="photo-frame">
+          <div class="color-box yellow"></div>
+          <div class="label">KUNING</div>
+        </div>
+      </div>
+
+      <!-- Baris 3 -->
+      <div class="card" onclick="speakColor('biru')">
+        <div class="photo-frame">
+          <div class="color-box blue"></div>
+          <div class="label">BIRU</div>
+        </div>
+      </div>
+
+      <div class="card" onclick="speakColor('pink')">
+        <div class="photo-frame">
+          <div class="color-box pink"></div>
+          <div class="label">PINK</div>
+        </div>
+      </div>
+
+      <!-- Baris 4 -->
+      <div class="card" onclick="speakColor('ungu')">
+        <div class="photo-frame">
+          <div class="color-box purple"></div>
+          <div class="label">UNGU</div>
+        </div>
+      </div>
+
+      <div class="card" onclick="speakColor('cokelat')">
+        <div class="photo-frame">
+          <div class="color-box brown"></div>
+          <div class="label">COKELAT</div>
+        </div>
+      </div>
+
+      <!-- Baris 5 -->
+      <div class="card" onclick="speakColor('hitam')">
+        <div class="photo-frame">
+          <div class="color-box black"></div>
+          <div class="label">HITAM</div>
+        </div>
+      </div>
+
+      <div class="card" onclick="speakColor('putih')">
+        <div class="photo-frame">
+          <div class="color-box white"></div>
+          <div class="label">PUTIH</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="dekorasi-bawah">
+      <div class="pelangi">
+        <img src="gambarsim/pelangi.png" alt="" />
+      </div>
+      <div class="tanah">
+        <img src="gambarsim/tanah.png" alt="" />
+      </div>
+      <div class="pohon">
+        <img src="gambarsim/pohon.png" alt="" />
+      </div>
+    </div>
+
+    <a href="startwarna.html" style="text-decoration: none;">
+  <div class="button" style="cursor: pointer;">
+    <img
+      src="gambarsim/stik2.png"
+      alt="Controller"
+      class="button-icon-left"
+    />
+
+    <button>Game</button>
+
+    <img src="gambarsim/img-3.png" alt="Balloon" class="button-icon-right" />
+  </div>
+</a>
+
+    <script>
+      function speakColor(color) {
+        if ("speechSynthesis" in window) {
+          const utterance = new SpeechSynthesisUtterance(color);
+          utterance.lang = "id-ID";
+          utterance.rate = 0.9;
+          window.speechSynthesis.speak(utterance);
+        } else {
+          alert("Browser Anda tidak mendukung text-to-speech");
+        }
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Game Drag & Drop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- GAME PAGE -->
+<div id="gamePage" class="page active">
+
+  <!-- LANGIT -->
+  <div class="sky">
+
+    <!-- AWAN -->
+    <img src="assets/awan.png" class="cloud cloud-1">
+    <img src="assets/awan.png" class="cloud cloud-2">
+
+    <!-- PESAWAT + SOAL -->
+    <div class="soal-wrapper">
+      <img src="assets/pesawat.png" class="pesawat">
+      <div class="soal-text">5 + 5</div>
+    </div>
+  </div>
+
+  <div class="grass-back"></div>
+
+  <!-- GAWANG -->
+  <div class="goal-area">
+
+    <img src="assets/bendera.png" class="flag flag-right">
+
+    <img src="assets/gawang.png" class="goal-img">
+
+    <div class="goal">
+      <div class="target yellow" data-value="10">10</div>
+      <div class="target pink" data-value="8">8</div>
+      <div class="target green" data-value="12">12</div>
+    </div>
+  </div>
+
+  <!-- RUMPUT -->
+  <div class="grass"></div>
+
+  <!-- BOLA -->
+  <img src="assets/bola.png" id="ball" draggable="true">
+
+  <!-- PANAH -->
+  <img src="assets/panah.png" id="nextBtn">
+
+</div>
+
+<!-- RESULT PAGE -->
+<div id="resultPage" class="page result-bg">
+  <div class="result-box">
+    <div id="stars" class="stars"></div>
+    <p id="resultText"></p>
+
+        <div class="actions">
+
+        <!-- RETRY -->
+        <img src="assets/btn-retry.png" id="retryBtn" class="action-btn">
+
+        <!-- HOME -->
+        <img src="assets/btn-home.png" id="homeBtn" class="action-btn">
+
+        </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

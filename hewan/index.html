@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Edukasi Hewan</title>
+    <link rel="stylesheet" href="gamehewan1.css">
+</head>
+<body>
+    <div class="game-container">
+        <a href="gamestart.html" class="nav-btn btn-back">
+            <img src="game/panah kiri.png" alt="Kembali">
+        </a>
+        
+        <a href="score.html" class="nav-btn btn-next disabled" id="nextBtn">
+    <img src="game/panah kanan.png" alt="Lanjut">
+</a>
+
+        <div class="animal-slot" id="target-tiger">
+            <img src="assets/placeholder.png" class="placeholder-img">
+            <span>Harimau</span>
+        </div>
+        
+        <div class="animal-slot" id="target-dolphin">
+            <img src="assets/placeholder.png" class="placeholder-img">
+            <span>Lumba-Lumba</span>
+        </div>
+
+        <div class="animal-slot" id="target-fish">
+            <img src="assets/placeholder.png" class="placeholder-img">
+            <span>Ikan</span>
+        </div>
+
+        <div class="animal-slot" id="target-flamingo">
+            <img src="assets/placeholder.png" class="placeholder-img">
+            <span>Flaminggo</span>
+        </div>
+
+        <div class="instruction-box">
+            Tempatkan Hewan Hewan Ini Sesuai Tempat Hidup Mereka
+        </div>
+
+        <div class="animal-source-area">
+            <div class="draggable-animal draggable-tiger" draggable="true">
+                <img src="game/harimau.png" alt="Harimau">
+            </div>
+            <div class="draggable-animal draggable-dolphin" draggable="true">
+                <img src="game/lumbalumba.png" alt="Lumba-Lumba">
+            </div>
+            <div class="draggable-animal draggable-flamingo" draggable="true">
+                <img src="game/flaminggo.png" alt="Flaminggo">
+            </div>
+            <div class="draggable-animal draggable-fish" draggable="true">
+                <img src="game/fish.png" alt="Ikan">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
